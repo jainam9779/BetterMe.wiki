@@ -8,4 +8,12 @@ The app's design focuses on simplicity and effectiveness, utilizing intuitive la
 ### 2. **Habit Detail Screen**
 - Detailed view of individual habits, including options to edit and delete.
 
-### 3. **Progress
+### 3. **Progress Screen**
+- Charts and calendars displaying habit completion over time.
+
+### 4. **Settings Screen**
+- Options for configuring notifications, data sync, and app preferences.
+
+---
+
+[Back to Home](./Home)
